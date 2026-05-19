@@ -1,0 +1,27 @@
+{
+  "state": "idle",
+  "hunger": 58.57398269176467,
+  "happiness": 99.95036463737488,
+  "energy": 41.374025602339444,
+  "favor": 63.0,
+  "points": 9,
+  "inventory": {},
+  "file_bag": [],
+  "action_counts": {
+    "pat": 16,
+    "fishing_cast": 61,
+    "fish_catch_virtual": 42,
+    "fish_catch_file": 15,
+    "fish_catch_process": 3,
+    "auto_fishing_cast": 60,
+    "auto_fishing_file_saved": 12,
+    "shop_buy": 3,
+    "item_use": 3
+  },
+  "ai": {
+    "enabled": true,
+    "api_key": "0",
+    "api_url": "https://api.deepseek.com/v1/chat/completions",
+    "model": "deepseek-chat"
+  }
+}
